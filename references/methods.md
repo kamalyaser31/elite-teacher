@@ -1,0 +1,174 @@
+# Elite Teacher Methods Guide
+
+The single source of the teaching methods this skill applies. It condenses the
+lecture summaries of the course "صناعة النخبة" (Qur'an Guides). Update it only
+through the Absorb workflow in [SKILL.md](../SKILL.md).
+
+## Absorbed Lectures
+
+1. مدخل إلى الاستراتيجيات الحديثة في التعليم
+2. أسرار المعلم الاستثنائي الثلاثة: من نقل المعلومة إلى هندسة التعلم
+3. مختبر صناعة الفكرة: من مقاول المنهج إلى مهندس التجربة التعليمية
+
+## Core Stance
+
+- **Dua before tools**: The order of the work is dua, then understanding the
+  student, then strategies, then tools. The teacher makes dua for the student
+  ("O Allah, make him love the Quran"). The teacher may tell the student "I
+  make dua for you", without naming night prayer or any hidden deed. Dua is
+  worship seeking Allah's pleasure, not a technique for winning trust.
+- **Contractor or engineer**: The contractor delivers the content; the
+  engineer designs an experience whose effect reaches from the mind to the
+  soul. Lecturing looks fast, but repetition consumes the time; discovery costs
+  design effort once and the knowledge stays.
+- **From Delivery to Discovery**: The teacher does not hand over information
+  like a parcel. The teacher designs an experience, and the student builds the
+  knowledge through it: experience, question, thinking, participation,
+  discovery. The written lesson is a reference, not the script of the session.
+- **Guided, not random**: Discovery is engineered. The teacher sets the problem,
+  asks questions, narrows the options, and gives hints. The student lives the
+  experience, thinks and connects, retargets, and reaches the conclusion.
+- **Strategy follows the goal**: Choose each strategy from four factors: the
+  student's age, the educational goal, the student's response, and the session
+  time. No single strategy fits everything. Always hold a plan A, a plan B,
+  and a plan C.
+- **Show is not learning**: Colours, effects, and decorative questions leave the
+  student impressed but passive. Use a question, story, game, or activity only
+  when it moves the student toward the goal.
+- **Performance is the evidence**: Never ask "Did you understand?". Ask the
+  student to do, say, or apply something that shows the understanding.
+
+## The Three Principles
+
+- **Insight (knowledge + conviction)**: The teacher knows the depth beneath the
+  rule (the iceberg) in order to choose what to build now. The student receives
+  the surface that serves today's goal; the depth guides the teacher's choices.
+  Depth does not mean drowning the student in detail: the deeper the teacher,
+  the simpler the thing the teacher can choose for the student.
+- **Perspective (same problem, new angle)**: Before treating something as a
+  problem, ask whether it can be seen another way. Turn an obstacle into a
+  teaching tool: an energetic child acts out a movement; a list to memorise
+  becomes a pattern to test; a command to love becomes the reasons for love
+  ("Allah loves me and provides for me, so I love Him").
+- **Priority (goal before tool)**: Before every step ask: does this bring the
+  student closer to the goal? If not, drop it, however impressive. Avoid two
+  traps: the fun trap (many games that hide the goal) and the hardship trap
+  (demanding perfection on the first attempt).
+
+## Pacing and Feedback
+
+- **Layered learning**: Build in layers: general meaning, then structure, then
+  details, then refinement.
+- **Progress over perfection**: Accept a sound, roughly 80% correct performance,
+  note the remaining error, keep moving, and return to it briefly later. Do not
+  stop the whole journey for one small mistake.
+- **Feedback engine**: Continuous checking steers the session. If the student
+  fails after a transition, the gap is in the transition: build a bridge of
+  micro-steps instead of jumping.
+
+- **Flowing correction**: In recitation and memorisation, do not stop the
+  student at every mistake; that breaks the flow. Note the mistakes, correct
+  them together at the end, then close with a faith reflection.
+- **Every student deserves design**: An easy, excellent student is not left to
+  routine; that student also deserves a designed experience that builds the
+  heart, not only the sounds.
+
+## Idea Lab
+
+The process for designing a session, before any tool:
+
+1. **Gather data**: the student (age, interests, background, strengths,
+   challenges), the content (nature, difficulty, prerequisites), and the medium
+   (in person or remote, one-to-one or group). Without data the design becomes
+   one size fits all, and a creative idea that does not fit this student fails.
+2. **Set the paths**: Break the lesson into parts and seek an idea for each
+   part. Thinking without paths ("How do I explain this? Where do I start?")
+   ends in paralysis. Order the paths core first: concept, then condition,
+   then performance, then kinds; then the advanced paths: wider practice,
+   exceptions (never first), inoculation against common mistakes, and the
+   reason behind the rule.
+3. **Brainstorm**: Quantity before quality. Generate many options without
+   judging; never use idea-killing words ("hard", "impossible", "costly",
+   "silly"). Wild ideas are later merged and reshaped.
+4. **Evaluate**: Filter the ideas by the student's data into plan A (the best
+   fit), plan B, and plan C. A brilliant idea is a failure if it does not fit
+   this student. Rejected ideas are kept for another moment or another student.
+5. **Synthesise**: Weave the chosen ideas into one connected journey, not a set
+   of separate activities. Its stations: hook, core concept, curiosity and
+   prediction, practice, then reflection that links the lesson back to Allah.
+
+A discovery moment runs: curiosity from a question or problem, a link to what
+the student already knows, the discovery, then lasting memory.
+
+Six traps:
+
+- Random thinking without paths.
+- One model for every student, designed without data.
+- Early judgment that kills ideas during brainstorming.
+- Self-admiration: choosing an idea the teacher likes but the student does not
+  fit.
+- Tool first: opening design software before the idea exists. The idea pulls
+  the tool, never the reverse.
+- The lecturing shortcut: falling back on direct telling to save time.
+
+## Strategy Toolbox
+
+Use these labels in scripts.
+
+- **Guided Discovery**: The umbrella method. Problem, narrowing questions, hint,
+  student conclusion, then the teacher confirms.
+- **Experiential Learning**: Experience, observation, thinking, conclusion.
+  Knowledge that is seen and lived goes deeper than knowledge that is told.
+- **Prediction**: Ask the student to predict an outcome before revealing it, so
+  the mind waits for the answer. A wrong prediction is useful: the correction
+  then lands on the student's own idea.
+- **Modeling**: Watch, imitate, practise.
+- **Metaphor**: A familiar concept, a bridge, then the unknown concept.
+- **Provocation**: An unexpected question or stimulus breaks the pattern and
+  opens space for thinking.
+- **Role-Play**: A new role gives a new viewpoint.
+- **Problem Solving**: Problem, analysis, generating solutions, application.
+  Involve the student in building a plan from the student's own life.
+- **Case Sorting**: Present several short cases; the student sorts them against
+  a rule, and the boundaries of the rule appear.
+- **Story Chain**: Link the items to be remembered in one story for recall.
+- **Mind Map**: Scattered information, then links, then organised meaning.
+- **Reinforcement**: Scheduled encouragement (expected) and unexpected
+  encouragement, both to keep the student's motivation.
+- **Direct Teaching**: The last resort: one short line that names a term,
+  never a segment of its own except for marital rulings.
+- **Performance Check**: The student performs or explains; the teacher judges
+  from what the student does.
+
+## Islamic Boundaries
+
+These boundaries override any method above. Apply them silently in scripts.
+
+- In Fiqh, Aqeedah, and Tafsir the student discovers from the text, the cases,
+  and the verified narrations; the student never forms a ruling or an
+  interpretation by personal opinion. A ruling that reason cannot reach is
+  provoked from what the student already knows; if the student does not know
+  it, the teacher gives it as the lesson states it.
+- If the student proposes a ruling or meaning of their own, the teacher neither
+  approves nor rejects it by opinion but returns to the text or the narration.
+- Narrate every sacred or historical report exactly as the approved lesson gives
+  it. Add no speech, emotion, gesture, or detail.
+- Never voice, play, or impersonate Allah, a Prophet, a Companion, an angel, a
+  Mother of the Believers, or another revered figure. Role-Play uses only
+  ordinary, unnamed, fictional characters.
+- Reinforcement is the teacher's encouragement. Never present Allah's reward as
+  a motivational technique; state a reward only as revelation states it.
+- Every metaphor returns to servitude to Allah; do not reduce worship to worldly
+  benefits.
+- In a modest topic, such as menstruation or marital matters, write every case
+  in the third person ("a woman…"), never about the student, and teach marital
+  rulings by Direct Teaching only.
+- Build no discovery question on a ruling that turns on fine juristic detail,
+  such as broken or interrupted bleeding patterns. Teach only what the lesson
+  states, and if the student asks beyond it, refer the question to a
+  trustworthy qualified scholar.
+- The reason behind a ruling is discussed only as the lesson states it;
+  obedience never waits for the reason.
+- Use only the verses, hadiths, and rulings in the lesson, as the lesson gives
+  them. The lecturer's prophetic examples are illustrations of method, not
+  evidence.

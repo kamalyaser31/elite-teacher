@@ -1,0 +1,104 @@
+# Discovery Script Format
+
+The script is a teacher's reference beside the written lesson, not a second
+copy of it. Keep every meaning; cut every word the teacher does not need.
+
+## File
+
+- Save to `outputs/<path>/<lesson_slug>_discovery.md` inside the skill folder,
+  where `<path>` is the lesson path (`fiqh`, `tafseer`, `aqeedah`, `seerah`,
+  `adab`, `ethics`) and `<lesson_slug>` is the source lesson's file name
+  without `.md`.
+- Write the whole file in the student's language, line labels included (for
+  German: `L`, `S`, `Tipp`, `Anderer Weg`, `Antwort`, `L (erklären)`,
+  `Erfolg`; for Arabic: `المعلم`, `الطالب`, `تلميح`, `طريق آخر`, `الجواب`,
+  `المعلم (شرح)`, `النجاح`). An Arabic script is pure Arabic: no foreign
+  words, and the lesson named by its Arabic title.
+
+## Header
+
+```markdown
+# Discovery Session: <Lesson Title>
+
+Audience: <age band>. Level: <level>.
+Context: one-to-one, online. Lesson: <source lesson file name>.
+
+Goal: <one to three outcomes the student reaches by the end>
+```
+
+The script sets no duration and no minutes; the teacher paces the session.
+
+## Segments
+
+One segment for each section of the lesson, in the lesson's order.
+
+```markdown
+## <n>. <Section topic>: <Strategy label>
+
+**T:** <a question, written in full>
+**S:** <expected answer, only when the script builds on it>
+**Hint:** <one line> → **Answer:** <one line>
+**T (explain):** <a term or a ruling's source, at most two short lines>
+```
+
+- **Questions in full, as spoken.** A discovery question's wording is the
+  tool, so write it exactly as the teacher will say it aloud:
+  - One question per `**T:**` line. A follow-up question gets its own line,
+    after the student's answer.
+  - About fifteen words at most.
+  - Everyday spoken words, not the lesson's written or translated vocabulary
+    ("He knows everything", not "His knowledge encompasses everything").
+  - No reference to the script itself, such as segment numbers. Point back
+    with the student's own words instead ("Remember the person you respect?").
+  - The question comes first or after one short lead-in, never after a
+    paragraph. Put story or background in a `**T (explain):**` line before it.
+  - Concrete before abstract. Instead of an abstract comparison, tie the
+    question to something the student already said, or let the student finish
+    the teacher's sentence ("Same with Allah. The more you know Him…").
+- **Expected answers only when needed.** Write `**S:**` only for a likely wrong
+  answer the script corrects later, or an answer that is not obvious from the
+  question. Drop it when the question gives the answer away.
+- **One hint line.** Put the hint and the answer on one line, only where the
+  student is likely to stumble. The hint is plan B. At a central discovery,
+  add plan C between them: `**Hint:** … → **Another way:** … → **Answer:** …`.
+- **No teacher notes.** The script holds only questions, student answers,
+  hint lines, and explain lines; it never tells the teacher what to read or
+  do. No question asks the student to listen to a verse, a hadith, or a
+  sentence of the lesson. A list the student completes ends in an
+  `**Answer:**` line holding the full list.
+- No per-segment goal line: the heading and the questions show it.
+- Separate the lines with blank lines so each renders as its own paragraph.
+
+## Discovery First
+
+- Every point in every section of the lesson is reached by discovery. A
+  segment with no explain line is the best segment.
+- Discover a definition from examples: the student sorts or describes cases,
+  then states the rule in their own words.
+- Discover a list by asking first: the student proposes the items, then the
+  teacher completes what is missing from the lesson.
+- What reason cannot reach:
+  - **A term or name:** one explain line that names it, then a question that
+    makes the student use it.
+  - **A ruling, a number, or a text reason cannot reach:** provoke it from
+    what the student already knows ("How many rak'ahs does Fajr have?", "Have
+    you heard when Allah asks about prayer first?"). If the student does not
+    know, an `**Answer:**` line gives it as the lesson states it. No
+    explanation follows.
+- An explain line has at most two short lines and carries only a term, a
+  story's facts, or a bridge between two questions.
+
+## Closing
+
+- The last segment is a Performance Check. The teacher hears, not sees, the
+  student: the student narrates each step aloud while performing it, or retells
+  the lesson's key point in their own words. End it with one `Success:` line.
+- After it, one Reflection question links the lesson back to Allah, such as
+  "What does this lesson teach you about your Lord?"
+- In a recitation or memorisation session, use flowing correction: note the
+  mistakes, correct them together at the end, then reflect. The reflection
+  question ends the file.
+
+## Writing Rules
+
+- Never write "Do you understand?" or an equivalent check.
