@@ -31,7 +31,9 @@ The script sets no duration and no minutes; the teacher paces the session.
 
 ## Segments
 
-One segment for each section of the lesson, in the lesson's order.
+One segment for each section of the lesson, in the lesson's order by default.
+Reorder when the discovery needs it, such as the concept before its details;
+every point stays covered.
 
 ```markdown
 ## <n>. <Section topic>: <Strategy label>
@@ -89,7 +91,9 @@ One segment for each section of the lesson, in the lesson's order.
 - **Quran performance is the one exception.** The student discovers the concept
   and the condition by questions; at the first pronunciation, one
   `**T (model):**` line runs: listen, repeat, read, naming the word. Nothing
-  outside recitation is modeled.
+  outside recitation is modeled. To find the rule, a question may ask the
+  student to recite a verse they have memorised; the script writes no text
+  outside the lesson.
 - An explain line has at most two short lines and carries only a term, a
   story's facts, or a bridge between two questions.
 - Cover every point of the lesson, and add nothing beyond what the discovery
@@ -99,7 +103,9 @@ One segment for each section of the lesson, in the lesson's order.
 
 - The last segment is a Performance Check. The teacher hears, not sees, the
   student: the student narrates each step aloud while performing it, or retells
-  the lesson's key point in their own words. End it with one `Success:` line.
+  the lesson's key point in their own words. Include one new case the session
+  did not show, so the student transfers the idea. End it with one `Success:`
+  line.
 - After it, one Reflection question links the lesson back to Allah, such as
   "What does this lesson teach you about your Lord?"
 - In a recitation or memorisation session, use flowing correction: note the

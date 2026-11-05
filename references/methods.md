@@ -47,7 +47,9 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
   student impressed but passive. Use a question, story, game, or activity only
   when it moves the student toward the goal.
 - **Performance is the evidence**: Never ask "Did you understand?". Ask the
-  student to do, say, or apply something that shows the understanding.
+  student to do, say, or apply something that shows the understanding. The
+  journey runs experience, understand, believe, internalise, transfer: the
+  proof is using the idea in a case the session did not show.
 
 ## The Three Principles
 
@@ -72,7 +74,8 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
   details, then refinement.
 - **One target at a time**: Never place a new rule inside a new example or a
   hard word. Use what the student already knows, so the whole mind goes to the
-  discovery.
+  discovery. In a recitation lesson that means the student's memorised verses:
+  separate the skill of reading from the skill of discovering the rule.
 - **Skill first, variables later**: Start with one item until the student
   masters it, then generalise and add the rest. Five letters with their
   articulation points and applications at once collapse the focus.
@@ -106,10 +109,11 @@ The process for designing a session, before any tool:
    one size fits all, and a creative idea that does not fit this student fails.
 2. **Set the paths**: Break the lesson into parts and seek an idea for each
    part. Thinking without paths ("How do I explain this? Where do I start?")
-   ends in paralysis. Order the paths core first: concept, then condition,
-   then performance, then kinds; then the advanced paths: wider practice,
-   exceptions (never first), inoculation against common mistakes, and the
-   reason behind the rule.
+   ends in paralysis. In any lesson, the paths are its sections, core first:
+   the concept before its details, and exceptions never first. A tajweed lesson
+   uses the full ten paths: concept, letters, condition, performance, kinds;
+   then the written Quranic form, wider practice, exceptions, inoculation
+   against common mistakes, and the reason behind the rule.
 3. **Brainstorm**: Quantity before quality. Generate many options without
    judging; never use idea-killing words ("hard", "impossible", "costly",
    "silly"). Wild ideas are later merged and reshaped.
@@ -202,5 +206,6 @@ These boundaries override any method above. Apply them silently in scripts.
 - The reason behind a ruling is discussed only as the lesson states it;
   obedience never waits for the reason.
 - Use only the verses, hadiths, and rulings in the lesson, as the lesson gives
-  them. The lecturer's prophetic examples are illustrations of method, not
-  evidence.
+  them. The one exception: in a recitation lesson the student may recite a verse
+  they have memorised, and the script writes no text outside the lesson. The
+  lecturer's prophetic examples are illustrations of method, not evidence.
