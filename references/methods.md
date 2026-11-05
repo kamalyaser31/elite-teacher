@@ -9,6 +9,7 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
 1. مدخل إلى الاستراتيجيات الحديثة في التعليم
 2. أسرار المعلم الاستثنائي الثلاثة: من نقل المعلومة إلى هندسة التعلم
 3. مختبر صناعة الفكرة: من مقاول المنهج إلى مهندس التجربة التعليمية
+4. هندسة اكتشاف المعرفة: آليات ابتكار عرض المعلومة القرآنية
 
 ## Core Stance
 
@@ -17,6 +18,11 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
   ("O Allah, make him love the Quran"). The teacher may tell the student "I
   make dua for you", without naming night prayer or any hidden deed. Dua is
   worship seeking Allah's pleasure, not a technique for winning trust.
+- **The godly teacher**: AI tools and videos explain, interact, and correct for
+  free. What they cannot do remains the teacher's: to carry the student's
+  concern and want the student's guidance, to tie the student to Allah and make
+  dua, to notice the heart and not only the performance, and to deal with a
+  person, not a task.
 - **Contractor or engineer**: The contractor delivers the content; the
   engineer designs an experience whose effect reaches from the mind to the
   soul. Lecturing looks fast, but repetition consumes the time; discovery costs
@@ -25,13 +31,18 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
   like a parcel. The teacher designs an experience, and the student builds the
   knowledge through it: experience, question, thinking, participation,
   discovery. The written lesson is a reference, not the script of the session.
+- **Discovery or entertaining delivery**: A story, visuals, and a good voice can
+  still be delivery with a receiving student. It is discovery only when the
+  teacher designs what is observed and the student observes, compares, thinks,
+  and concludes.
 - **Guided, not random**: Discovery is engineered. The teacher sets the problem,
   asks questions, narrows the options, and gives hints. The student lives the
   experience, thinks and connects, retargets, and reaches the conclusion.
 - **Strategy follows the goal**: Choose each strategy from four factors: the
   student's age, the educational goal, the student's response, and the session
   time. No single strategy fits everything. Always hold a plan A, a plan B,
-  and a plan C.
+  and a plan C. Discovery builds understanding; Modeling secures Quran
+  performance.
 - **Show is not learning**: Colours, effects, and decorative questions leave the
   student impressed but passive. Use a question, story, game, or activity only
   when it moves the student toward the goal.
@@ -59,6 +70,18 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
 
 - **Layered learning**: Build in layers: general meaning, then structure, then
   details, then refinement.
+- **One target at a time**: Never place a new rule inside a new example or a
+  hard word. Use what the student already knows, so the whole mind goes to the
+  discovery.
+- **Skill first, variables later**: Start with one item until the student
+  masters it, then generalise and add the rest. Five letters with their
+  articulation points and applications at once collapse the focus.
+- **Small wins**: Divide a discovery into steps, such as meaning, then item,
+  then condition. Each step reached builds the student's confidence.
+- **Remove distractions**: Delete what does not serve the direct goal. The
+  target is directed attention, not an impressive presentation: a bouncing
+  ball alone, not a whole match. Useful is not necessary: add no detail
+  beyond what the student needs.
 - **Progress over perfection**: Accept a sound, roughly 80% correct performance,
   note the remaining error, keep moving, and return to it briefly later. Do not
   stop the whole journey for one small mistake.
@@ -122,10 +145,19 @@ Use these labels in scripts.
 - **Prediction**: Ask the student to predict an outcome before revealing it, so
   the mind waits for the answer. A wrong prediction is useful: the correction
   then lands on the student's own idea.
-- **Modeling**: Watch, imitate, practise.
-- **Metaphor**: A familiar concept, a bridge, then the unknown concept.
+- **Modeling**: Listen, repeat, read. Used at the first pronunciation in a
+  Quran performance, after the student has discovered the concept and the
+  condition: the first input must be correct, because a mistake the student
+  produces alone costs double to erase.
+- **Metaphor**: A familiar concept, a bridge, then the unknown concept. The
+  example must be familiar to this student and keep the dignity of the Quran
+  gathering. If the student needs effort to grasp the example, it has become a
+  new lesson and a burden.
 - **Provocation**: An unexpected question or stimulus breaks the pattern and
-  opens space for thinking.
+  opens space for thinking. If the concept is a sound, begin with a sound
+  mystery before any picture.
+- **Contrast**: Two cases that differ in one thing; the student compares them
+  and discovers the condition, while the teacher narrows the options.
 - **Role-Play**: A new role gives a new viewpoint.
 - **Problem Solving**: Problem, analysis, generating solutions, application.
   Involve the student in building a plan from the student's own life.

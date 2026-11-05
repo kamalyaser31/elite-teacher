@@ -11,9 +11,10 @@ copy of it. Keep every meaning; cut every word the teacher does not need.
   without `.md`.
 - Write the whole file in the student's language, line labels included (for
   German: `L`, `S`, `Tipp`, `Anderer Weg`, `Antwort`, `L (erklären)`,
-  `Erfolg`; for Arabic: `المعلم`, `الطالب`, `تلميح`, `طريق آخر`, `الجواب`,
-  `المعلم (شرح)`, `النجاح`). An Arabic script is pure Arabic: no foreign
-  words, and the lesson named by its Arabic title.
+  `L (vormachen)`, `Erfolg`; for Arabic: `المعلم`, `الطالب`, `تلميح`,
+  `طريق آخر`, `الجواب`, `المعلم (شرح)`, `المعلم (نموذج)`, `النجاح`). An Arabic
+  script is pure Arabic: no foreign words, and the lesson named by its Arabic
+  title.
 
 ## Header
 
@@ -85,8 +86,14 @@ One segment for each section of the lesson, in the lesson's order.
     you heard when Allah asks about prayer first?"). If the student does not
     know, an `**Answer:**` line gives it as the lesson states it. No
     explanation follows.
+- **Quran performance is the one exception.** The student discovers the concept
+  and the condition by questions; at the first pronunciation, one
+  `**T (model):**` line runs: listen, repeat, read, naming the word. Nothing
+  outside recitation is modeled.
 - An explain line has at most two short lines and carries only a term, a
   story's facts, or a bridge between two questions.
+- Cover every point of the lesson, and add nothing beyond what the discovery
+  needs: no extra hint, explain line, or example.
 
 ## Closing
 
