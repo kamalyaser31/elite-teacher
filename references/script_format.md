@@ -99,6 +99,16 @@ every point stays covered.
 - Cover every point of the lesson, and add nothing beyond what the discovery
   needs: no extra hint, explain line, or example.
 
+## Motivation in the Questions
+
+Build these into the questions, with no separate game, points, or time limit:
+
+- One question opened in the first segment and answered near the end.
+- One point where the student chooses or brings their own way.
+- One point built on the student's own example from their life.
+- One question midway where the student counts what they have discovered and
+  what remains.
+
 ## Closing
 
 - The last segment is a Performance Check. The teacher hears, not sees, the

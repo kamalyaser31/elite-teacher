@@ -10,6 +10,7 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
 2. أسرار المعلم الاستثنائي الثلاثة: من نقل المعلومة إلى هندسة التعلم
 3. مختبر صناعة الفكرة: من مقاول المنهج إلى مهندس التجربة التعليمية
 4. هندسة اكتشاف المعرفة: آليات ابتكار عرض المعلومة القرآنية
+5. هندسة الدوافع: إطار Octalysis
 
 ## Core Stance
 
@@ -138,6 +139,26 @@ Six traps:
   the tool, never the reverse.
 - The lecturing shortcut: falling back on direct telling to save time.
 
+## Motivation
+
+Motivation is designed into the path of the session, not added as a separate
+game. Points and badges with no meaning lose their value at once. The student
+should feel curiosity and ownership, not feel that a game is being played.
+
+- **Meaning**: Tie the discovery to servitude to Allah in a question, never in
+  rousing phrases.
+- **Curiosity gap**: Open a question early and leave it unanswered until the
+  student returns to it near the end.
+- **Choice**: At one point the student chooses, or brings their own way.
+- **Ownership**: Build one point on the student's own example from their life,
+  so the lesson becomes theirs.
+- **Seeing progress**: Midway, the student counts what they have discovered so
+  far and what remains.
+- **Doors and keys**: The student's data are the doors; the motives are the
+  keys. A student who loses interest is not assumed to be lazy: the key may be
+  wrong, so change it. Plans B and C may change the motive, not only the
+  explanation.
+
 ## Strategy Toolbox
 
 Use these labels in scripts.
@@ -196,6 +217,10 @@ These boundaries override any method above. Apply them silently in scripts.
   a motivational technique; state a reward only as revelation states it.
 - Every metaphor returns to servitude to Allah; do not reduce worship to worldly
   benefits.
+- Motives lead the student to what benefits them and brings them nearer to
+  Allah; they never manipulate the student. No act of worship is explained as a
+  psychological motive, and no student is told they hold a rank unless the
+  lesson states it.
 - In a modest topic, such as menstruation or marital matters, write every case
   in the third person ("a woman…"), never about the student, and teach marital
   rulings by Direct Teaching only.
