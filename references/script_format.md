@@ -46,8 +46,12 @@ every point stays covered.
 
 - **Questions in full, as spoken.** A discovery question's wording is the
   tool, so write it exactly as the teacher will say it aloud:
-  - One question per `**T:**` line. A follow-up question gets its own line,
-    after the student's answer.
+  - One question per `**T:**` line, one answer per question. A follow-up
+    question gets its own line, after the student's answer.
+  - No yes-or-no question: it gives no evidence. Ask what, which, or what
+    differs ("What did you hear?", not "Did you hear it?").
+  - One case per question. In case sorting, give the cases one after another,
+    never as a list in one line.
   - About fifteen words at most.
   - Everyday spoken words, not the lesson's written or translated vocabulary
     ("He knows everything", not "His knowledge encompasses everything").
@@ -81,8 +85,10 @@ every point stays covered.
 - Discover a list by asking first: the student proposes the items, then the
   teacher completes what is missing from the lesson.
 - What reason cannot reach:
-  - **A term or name:** one explain line that names it, then a question that
-    makes the student use it.
+  - **A term or name:** after the discovery, one explain line that names it,
+    first in words the student understands, then the Arabic term; then a
+    question that makes the student use it. In tajweed for non-Arabs, no
+    question tests the Arabic name.
   - **A ruling, a number, or a text reason cannot reach:** provoke it from
     what the student already knows ("How many rak'ahs does Fajr have?", "Have
     you heard when Allah asks about prayer first?"). If the student does not
@@ -106,8 +112,8 @@ Build these into the questions, with no separate game, points, or time limit:
 - One question opened in the first segment and answered near the end.
 - One point where the student chooses or brings their own way.
 - One point built on the student's own example from their life.
-- One question midway where the student counts what they have discovered and
-  what remains.
+- One question closing each segment, where the student sums up in one sentence
+  what that segment discovered.
 
 ## Closing
 

@@ -10,7 +10,10 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
 2. أسرار المعلم الاستثنائي الثلاثة: من نقل المعلومة إلى هندسة التعلم
 3. مختبر صناعة الفكرة: من مقاول المنهج إلى مهندس التجربة التعليمية
 4. هندسة اكتشاف المعرفة: آليات ابتكار عرض المعلومة القرآنية
-5. هندسة الدوافع: إطار Octalysis
+5. معلمان وعالمان مختلفان: من كثرة الشرح إلى هندسة التعلم
+6. فنيات عرض المعلومة: التنفيذ يتفوق على الاستراتيجية
+
+Supplementary lecture: هندسة الدوافع: إطار Octalysis
 
 ## Core Stance
 
@@ -82,6 +85,22 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
   articulation points and applications at once collapse the focus.
 - **Small wins**: Divide a discovery into steps, such as meaning, then item,
   then condition. Each step reached builds the student's confidence.
+- **Meaning before label**: Discover the thing first, then give it a name the
+  student understands at once in their own language, then the Arabic term, then
+  join the two ("bouncing sound: qalqalah"). Terms serve understanding; in
+  tajweed for non-Arabs the Arabic name is never tested.
+- **One example at a time**: Show one example, then the next; a large set at
+  once signals difficulty.
+- **Attention pulses**: Attention fades along one pattern and renews in pulses:
+  mystery, question, challenge, discovery, feedback, achievement. Alternate
+  them; no long run of questions in one pattern.
+- **Practical before theoretical**: In tajweed, how it is pronounced, how long,
+  and when it applies come first. Definitions and names of kinds stay short;
+  the reason is given in a simple form and never tested.
+- **No false supports**: In tajweed, never write a Quran word in Latin letters,
+  which teaches an approximate sound, and never tie a rule to a colour-coded
+  mushaf, whose cue vanishes when the student recites from memory. The response
+  rests on rule and condition; the mushaf sign comes after mastery, as support.
 - **Remove distractions**: Delete what does not serve the direct goal. The
   target is directed attention, not an impressive presentation: a bouncing
   ball alone, not a whole match. Useful is not necessary: add no detail
@@ -128,7 +147,7 @@ The process for designing a session, before any tool:
 A discovery moment runs: curiosity from a question or problem, a link to what
 the student already knows, the discovery, then lasting memory.
 
-Six traps:
+Traps:
 
 - Random thinking without paths.
 - One model for every student, designed without data.
@@ -138,6 +157,9 @@ Six traps:
 - Tool first: opening design software before the idea exists. The idea pulls
   the tool, never the reverse.
 - The lecturing shortcut: falling back on direct telling to save time.
+- Stretching: drawing out a story or the steps of a discovery until the student
+  forgets the goal. If it does not serve the objective, remove it.
+- Off-topic: leaving the session's goal breaks the flow and adds load.
 
 ## Motivation
 
@@ -152,8 +174,9 @@ should feel curiosity and ownership, not feel that a game is being played.
 - **Choice**: At one point the student chooses, or brings their own way.
 - **Ownership**: Build one point on the student's own example from their life,
   so the lesson becomes theirs.
-- **Seeing progress**: Midway, the student counts what they have discovered so
-  far and what remains.
+- **Progressive summary**: Before moving on, the student sums up in one sentence
+  what the part just discovered; it fixes the knowledge and builds the next
+  layer.
 - **Doors and keys**: The student's data are the doors; the motives are the
   keys. A student who loses interest is not assumed to be lazy: the key may be
   wrong, so change it. Plans B and C may change the motive, not only the
@@ -164,7 +187,9 @@ should feel curiosity and ownership, not feel that a game is being played.
 Use these labels in scripts.
 
 - **Guided Discovery**: The umbrella method. Problem, narrowing questions, hint,
-  student conclusion, then the teacher confirms.
+  student conclusion, then the teacher confirms. When the student stumbles, the
+  hint points to something from the student's world; never give the answer
+  outright, and never say only "try again".
 - **Experiential Learning**: Experience, observation, thinking, conclusion.
   Knowledge that is seen and lived goes deeper than knowledge that is told.
 - **Prediction**: Ask the student to predict an outcome before revealing it, so
@@ -177,7 +202,10 @@ Use these labels in scripts.
 - **Metaphor**: A familiar concept, a bridge, then the unknown concept. The
   example must be familiar to this student and keep the dignity of the Quran
   gathering. If the student needs effort to grasp the example, it has become a
-  new lesson and a burden.
+  new lesson and a burden. Match the analogy to the skill: a sound to a sound,
+  a picture to a picture, a movement to a movement. Madd is a long cheer, not a
+  stretched rubber band; idgham is sound assimilation in the student's own
+  language, not sugar dissolving in water.
 - **Provocation**: An unexpected question or stimulus breaks the pattern and
   opens space for thinking. If the concept is a sound, begin with a sound
   mystery before any picture.
@@ -191,7 +219,8 @@ Use these labels in scripts.
 - **Story Chain**: Link the items to be remembered in one story for recall.
 - **Mind Map**: Scattered information, then links, then organised meaning.
 - **Reinforcement**: Scheduled encouragement (expected) and unexpected
-  encouragement, both to keep the student's motivation.
+  encouragement, both to keep the student's motivation. It matches the size of
+  the achievement; over-rewarding feels fake and loses its value.
 - **Direct Teaching**: The last resort: one short line that names a term,
   never a segment of its own except for marital rulings.
 - **Performance Check**: The student performs or explains; the teacher judges
