@@ -1,6 +1,6 @@
 ---
 name: elite-teacher
-description: Turns an approved Islamic lesson into a full guided-discovery dialogue script for a one-to-one online session, following the teaching methods of the course "صناعة النخبة", and absorbs new lecture summaries of that course into its methods guide. Use when the user asks to teach a lesson by discovery, to write a discovery script or session dialogue (درس اكتشافي، حوار الحصة، الطريقة الاكتشافية، صناعة النخبة), or gives a new lecture summary of the course to add.
+description: Turns an approved Islamic lesson into a guided-discovery guide of spoken provoking questions, with answers, hints, and short explain lines, for a one-to-one online session, following the teaching methods of the course "صناعة النخبة", and absorbs new lecture summaries of that course into its methods guide. Use when the user asks to teach a lesson by discovery, to write a discovery script or session dialogue (درس اكتشافي، حوار الحصة، الطريقة الاكتشافية، صناعة النخبة), or gives a new lecture summary of the course to add.
 ---
 
 # Elite Teacher

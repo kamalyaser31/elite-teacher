@@ -46,11 +46,10 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
 - **Guided, not random**: Discovery is engineered. The teacher sets the problem,
   asks questions, narrows the options, and gives hints. The student lives the
   experience, thinks and connects, retargets, and reaches the conclusion.
-- **Strategy follows the goal**: Choose each strategy from four factors: the
-  student's age, the educational goal, the student's response, and the session
-  time. No single strategy fits everything. Always hold a plan A, a plan B,
-  and a plan C. Discovery builds understanding; Modeling secures Quran
-  performance.
+- **Strategy follows the goal**: Choose each strategy from three factors: the
+  student's age, the educational goal, and the student's response. No single
+  strategy fits everything. Always hold a plan A, a plan B, and a plan C.
+  Discovery builds understanding; Modeling secures Quran performance.
 - **Show is not learning**: Colours, effects, and decorative questions leave the
   student impressed but passive. Use a question, story, game, or activity only
   when it moves the student toward the goal.
@@ -82,8 +81,7 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
   details, then refinement.
 - **One target at a time**: Never place a new rule inside a new example or a
   hard word. Use what the student already knows, so the whole mind goes to the
-  discovery. In a recitation lesson that means the student's memorised verses:
-  separate the skill of reading from the skill of discovering the rule.
+  discovery.
 - **Skill first, variables later**: Start with one item until the student
   masters it, then generalise and add the rest. Five letters with their
   articulation points and applications at once collapse the focus.
@@ -92,24 +90,9 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
 - **First impression**: The first lesson of a series also trains the discovery
   mindset and builds trust; give it more sure wins and short, certain steps,
   so the harder rules later arrive with pleasure.
-- **Joker plan for recitation lessons**: (1) an unexpected stimulus, such as a
-  long "Goal!" cheer or a word said with the nose closed; (2) a question that
-  interprets it; (3) linking it to a Quran word from the lesson or the
-  student's memorised verses; (4) discovering the first letter by comparison;
-  (5) discovering the condition; (6) tuning the performance on one letter and
-  one condition; (7) application: the student finds examples in what they have
-  memorised; (8) discovering the remaining letters; (9) the remaining
-  conditions and kinds; (10) returning to the book.
-- **Return to the book**: All interactive creativity evaporates unless it is
-  tied to the student's written reference. Close every session by having the
-  student find, in their written lesson, what they discovered.
 - **Meaning before label**: Discover the thing first, then give it a name the
   student understands at once in their own language, then the Arabic term, then
-  join the two ("bouncing sound: qalqalah"). Terms serve understanding; in
-  tajweed for non-Arabs the Arabic name is never tested.
-- **Triggers before names**: Teach a rule by the cause the student can see, not
-  by the name of its type: a madd letter followed by a hamza or a shaddah calls
-  for a longer madd. The student discovers the trigger; the name follows it.
+  join the two ("bouncing sound: qalqalah"). Terms serve understanding.
 - **Do not explain water with water**: When a concept is self-evident, such as
   lengthening a sound, skip any definition, story, or lead-in; go straight to
   live examples and let the student find what they share.
@@ -118,30 +101,57 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
 - **Attention pulses**: Attention fades along one pattern and renews in pulses:
   mystery, question, challenge, discovery, feedback, achievement. Alternate
   them; no long run of questions in one pattern.
-- **Practical before theoretical**: In tajweed, how it is pronounced, how long,
-  and when it applies come first. Definitions and names of kinds stay short;
-  the reason is given in a simple form and never tested.
-- **No false supports**: In tajweed, never write a Quran word in Latin letters,
-  which teaches an approximate sound, and never tie a rule to a colour-coded
-  mushaf, whose cue vanishes when the student recites from memory. The response
-  rests on rule and condition; the mushaf sign comes after mastery, as support.
 - **Remove distractions**: Delete what does not serve the direct goal. The
   target is directed attention, not an impressive presentation: a bouncing
   ball alone, not a whole match. Useful is not necessary: add no detail
   beyond what the student needs.
+- **Return to the book**: All interactive creativity evaporates unless it is
+  tied to the student's written reference. Close every session by having the
+  student find, in their written lesson, what they discovered.
 - **Progress over perfection**: Accept a sound, roughly 80% correct performance,
   note the remaining error, keep moving, and return to it briefly later. Do not
   stop the whole journey for one small mistake.
 - **Feedback engine**: Continuous checking steers the session. If the student
   fails after a transition, the gap is in the transition: build a bridge of
   micro-steps instead of jumping.
-
-- **Flowing correction**: In recitation and memorisation, do not stop the
-  student at every mistake; that breaks the flow. Note the mistakes, correct
-  them together at the end, then close with a faith reflection.
 - **Every student deserves design**: An easy, excellent student is not left to
   routine; that student also deserves a designed experience that builds the
   heart, not only the sounds.
+
+## Recitation Lessons
+
+These apply to tajweed and recitation lessons only.
+
+- **Paths**: A tajweed lesson uses the full ten paths: concept, letters,
+  condition, performance, kinds; then the written Quranic form, wider
+  practice, exceptions, inoculation against common mistakes, and the reason
+  behind the rule.
+- **Joker plan**: (1) an unexpected stimulus, such as a long "Goal!" cheer or a
+  word said with the nose closed; (2) a question that interprets it; (3)
+  linking it to a Quran word from the lesson or the student's memorised
+  verses; (4) discovering the first letter by comparison; (5) discovering the
+  condition; (6) tuning the performance on one letter and one condition; (7)
+  application: the student finds examples in what they have memorised; (8)
+  discovering the remaining letters; (9) the remaining conditions and kinds;
+  (10) returning to the book.
+- **Memorised verses first**: Separate the skill of reading from the skill of
+  discovering the rule: the rule is found in verses the student already knows
+  by heart.
+- **Triggers before names**: Teach a rule by the cause the student can see, not
+  by the name of its type: a madd letter followed by a hamza or a shaddah calls
+  for a longer madd. The student discovers the trigger; the name follows it.
+- **Practical before theoretical**: How it is pronounced, how long, and when it
+  applies come first. Definitions and names of kinds stay short; the reason is
+  given in a simple form and never tested. For non-Arabs the Arabic name of a
+  rule is never tested.
+- **No false supports**: Never write a Quran word in Latin letters, which
+  teaches an approximate sound, and never tie a rule to a colour-coded mushaf,
+  whose cue vanishes when the student recites from memory. The response rests
+  on rule and condition; the mushaf sign comes after mastery, as support.
+- **Flowing correction**: Do not stop the student at every mistake while
+  reciting; that breaks the flow. Note the mistakes, correct them together at
+  the end, then close with a faith reflection. This is the teacher's practice,
+  not a line of the script.
 
 ## Idea Lab
 
@@ -155,9 +165,7 @@ The process for designing a session, before any tool:
    part. Thinking without paths ("How do I explain this? Where do I start?")
    ends in paralysis. In any lesson, the paths are its sections, core first:
    the concept before its details, and exceptions never first. A tajweed lesson
-   uses the full ten paths: concept, letters, condition, performance, kinds;
-   then the written Quranic form, wider practice, exceptions, inoculation
-   against common mistakes, and the reason behind the rule.
+   uses the paths in Recitation Lessons.
 3. **Brainstorm**: Quantity before quality. Generate many options without
    judging; never use idea-killing words ("hard", "impossible", "costly",
    "silly"). Wild ideas are later merged and reshaped.
@@ -167,6 +175,7 @@ The process for designing a session, before any tool:
 5. **Synthesise**: Weave the chosen ideas into one connected journey, not a set
    of separate activities. Its stations: hook, core concept, curiosity and
    prediction, practice, then reflection that links the lesson back to Allah.
+   For a self-evident concept, the live examples are the hook.
 
 A discovery moment runs: curiosity from a question or problem, a link to what
 the student already knows, the discovery, then lasting memory.
@@ -210,11 +219,9 @@ decisions:
   types; a gamer student gets questions framed as levels and challenges, with
   no timer and no points.
 - A student with autism or hyperactivity gets very small steps, word by word,
-  sound-led input, and hide-and-reveal games with the verses; patience with
-  them is borne for Allah's reward.
-- A student who rejects Arabic: build the bond first, then start a challenge
-  on telling apart sounds of other languages, and lead from curiosity to
-  telling apart the Arabic letter, without pressure.
+  and sound-led input; patience with them is borne for Allah's reward.
+- A student who rejects Arabic: build the bond first, then lead gently by
+  curiosity, without pressure.
 - A sin or sensitive matter the file reveals is treated only through a
   third-person case ("What if someone did this?"), never pointed at the
   student.
@@ -304,13 +311,13 @@ Use these labels in scripts.
 
 These boundaries override any method above. Apply them silently in scripts.
 
-- In Fiqh, Aqeedah, and Tafsir the student discovers from the text, the cases,
-  and the verified narrations; the student never forms a ruling or an
-  interpretation by personal opinion. A ruling that reason cannot reach is
-  provoked from what the student already knows; if the student does not know
-  it, the teacher gives it as the lesson states it.
+- In Fiqh, Aqeedah, and Tafsir the student discovers from cases and from what
+  they already know; the student never forms a ruling or an interpretation by
+  personal opinion. A ruling that reason cannot reach is provoked from what the
+  student already knows; if the student does not know it, the teacher gives it
+  as the lesson states it.
 - If the student proposes a ruling or meaning of their own, the teacher neither
-  approves nor rejects it by opinion but returns to the text or the narration.
+  approves nor rejects it by opinion but returns to what the lesson states.
 - Narrate every sacred or historical report exactly as the approved lesson gives
   it. Add no speech, emotion, gesture, or detail.
 - Never voice, play, or impersonate Allah, a Prophet, a Companion, an angel, a

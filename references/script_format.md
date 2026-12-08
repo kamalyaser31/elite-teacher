@@ -50,7 +50,8 @@ every point stays covered.
   - One question per `**T:**` line, one answer per question. A follow-up
     question gets its own line, after the student's answer.
   - No yes-or-no question: it gives no evidence. Ask what, which, or what
-    differs ("What did you hear?", not "Did you hear it?").
+    differs ("What did you hear?", not "Did you hear it?"). Never "Do you
+    understand?" or any equivalent check.
   - One case per question. In case sorting, give the cases one after another,
     never as a list in one line.
   - About fifteen words at most.
@@ -118,6 +119,10 @@ Build these into the questions, with no separate game, points, or time limit:
 
 ## Closing
 
+The script ends in this order: the answer to the curiosity question opened in
+the first segment, the Performance Check, the `Success:` line, the return to
+the book, then the Reflection question.
+
 - The last segment is a Performance Check. The teacher hears, not sees, the
   student: the student narrates each step aloud while performing it, or retells
   the lesson's key point in their own words. Include one new case the session
@@ -127,11 +132,4 @@ Build these into the questions, with no separate game, points, or time limit:
 - After it, one question sends the student to the written lesson to find what
   they discovered ("Find in your lesson the rule you found today.").
 - Then one Reflection question links the lesson back to Allah, such as
-  "What does this lesson teach you about your Lord?"
-- In a recitation or memorisation session, use flowing correction: note the
-  mistakes, correct them together at the end, then reflect. The reflection
-  question ends the file.
-
-## Writing Rules
-
-- Never write "Do you understand?" or an equivalent check.
+  "What does this lesson teach you about your Lord?" It ends the file.
