@@ -8,7 +8,8 @@ copy of it. Keep every meaning; cut every word the teacher does not need.
 - Save to `outputs/<path>/<lesson_slug>_discovery.md` inside the skill folder,
   where `<path>` is the lesson path (`fiqh`, `tafseer`, `aqeedah`, `seerah`,
   `adab`, `ethics`) and `<lesson_slug>` is the source lesson's file name
-  without `.md`.
+  without `.md`. A script built on a student file adds `_personal-<n>` before
+  `_discovery`, with the next free number.
 - Write the whole file in the student's language, line labels included (for
   German: `L`, `S`, `Tipp`, `Anderer Weg`, `Antwort`, `L (erklären)`,
   `L (vormachen)`, `Erfolg`; for Arabic: `المعلم`, `الطالب`, `تلميح`,
@@ -120,9 +121,12 @@ Build these into the questions, with no separate game, points, or time limit:
 - The last segment is a Performance Check. The teacher hears, not sees, the
   student: the student narrates each step aloud while performing it, or retells
   the lesson's key point in their own words. Include one new case the session
-  did not show, so the student transfers the idea. End it with one `Success:`
-  line.
-- After it, one Reflection question links the lesson back to Allah, such as
+  did not show, so the student transfers the idea. In a recitation lesson, one
+  question compares the student's first reading in the session with the last:
+  "What changed?". End it with one `Success:` line.
+- After it, one question sends the student to the written lesson to find what
+  they discovered ("Find in your lesson the rule you found today.").
+- Then one Reflection question links the lesson back to Allah, such as
   "What does this lesson teach you about your Lord?"
 - In a recitation or memorisation session, use flowing correction: note the
   mistakes, correct them together at the end, then reflect. The reflection

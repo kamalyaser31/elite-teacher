@@ -21,7 +21,9 @@ to prepare it with `islamic-lesson-planner` first.
 1. **Read the lesson** the user names, in full.
 2. **Derive the inputs without asking.** Take the age band, level, and student
    language from the lesson's file name and content. The script sets no
-   duration. The context is always one-to-one online.
+   duration. The context is always one-to-one online. If the user also gives
+   a student file, read it and apply it as the methods guide's Student File
+   section says; never ask for one.
    The one exception is language: English lessons live under
    `lessons\outputs` and their German translations under `lessons\outputs_de`,
    in the same path folder with the same numeric prefix. If the lesson exists
@@ -34,8 +36,11 @@ to prepare it with `islamic-lesson-planner` first.
    ideas per path, keep the best fit as plan A and the next as plans B and C;
    weave them into one journey. Give every path a segment and a discovery
    strategy label.
-4. **Write the script** in the student's language and save it under the path in
-   the format file.
+4. **Write the script** in the student's language. Before saving, check it:
+   does each discovery start from what the student already knows; does each
+   question carry one target; does a sound rule start from a sound; is contrast
+   used wherever a difference is taught? Fix what fails, then save it under
+   the path in the format file.
 5. **Report** in Arabic: the saved path and the discovery segments chosen.
 
 ## Workflow B: Absorb a Lecture Summary

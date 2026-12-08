@@ -12,6 +12,10 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
 4. هندسة اكتشاف المعرفة: آليات ابتكار عرض المعلومة القرآنية
 5. معلمان وعالمان مختلفان: من كثرة الشرح إلى هندسة التعلم
 6. فنيات عرض المعلومة: التنفيذ يتفوق على الاستراتيجية
+7. فنيات عرض المعلومة وإعادة هندسة الدروس
+8. الدليل العملي للمعلم النخبة
+9. مهارة جمع وتحليل البيانات (1)
+10. من جمع البيانات إلى الذكاء المعلوماتي
 
 Supplementary lecture: هندسة الدوافع: إطار Octalysis
 
@@ -85,10 +89,30 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
   articulation points and applications at once collapse the focus.
 - **Small wins**: Divide a discovery into steps, such as meaning, then item,
   then condition. Each step reached builds the student's confidence.
+- **First impression**: The first lesson of a series also trains the discovery
+  mindset and builds trust; give it more sure wins and short, certain steps,
+  so the harder rules later arrive with pleasure.
+- **Joker plan for recitation lessons**: (1) an unexpected stimulus, such as a
+  long "Goal!" cheer or a word said with the nose closed; (2) a question that
+  interprets it; (3) linking it to a Quran word from the lesson or the
+  student's memorised verses; (4) discovering the first letter by comparison;
+  (5) discovering the condition; (6) tuning the performance on one letter and
+  one condition; (7) application: the student finds examples in what they have
+  memorised; (8) discovering the remaining letters; (9) the remaining
+  conditions and kinds; (10) returning to the book.
+- **Return to the book**: All interactive creativity evaporates unless it is
+  tied to the student's written reference. Close every session by having the
+  student find, in their written lesson, what they discovered.
 - **Meaning before label**: Discover the thing first, then give it a name the
   student understands at once in their own language, then the Arabic term, then
   join the two ("bouncing sound: qalqalah"). Terms serve understanding; in
   tajweed for non-Arabs the Arabic name is never tested.
+- **Triggers before names**: Teach a rule by the cause the student can see, not
+  by the name of its type: a madd letter followed by a hamza or a shaddah calls
+  for a longer madd. The student discovers the trigger; the name follows it.
+- **Do not explain water with water**: When a concept is self-evident, such as
+  lengthening a sound, skip any definition, story, or lead-in; go straight to
+  live examples and let the student find what they share.
 - **One example at a time**: Show one example, then the next; a large set at
   once signals difficulty.
 - **Attention pulses**: Attention fades along one pattern and renews in pulses:
@@ -161,6 +185,52 @@ Traps:
   forgets the goal. If it does not serve the objective, remove it.
 - Off-topic: leaving the session's goal breaks the flow and adds load.
 
+## Student File
+
+The teacher never assumes: each student is a unique case, not a copy of an
+earlier one with the same age or background. When the user gives a student
+file (such as the export of the student-data form), turn its data into
+decisions:
+
+- Draw examples, cases, and analogies from the student's interests, routine,
+  and world.
+- Avoid every example that could embarrass the student, such as one about
+  parents for a child of separated parents.
+- Set the depth by the student's nature: short and direct, or detailed and
+  analytical.
+- Fit the wording to the student's language level.
+- Read the keys the file gives: a favourite teacher shows the motivation key
+  (makes them laugh: humour; praises them: encouragement); the city shows the
+  culture and the kind of example the student connects with.
+- A student hurt by criticism or comparison gets no direct correction and no
+  comparison with others; hints and plan C are worded as support.
+- A kinesthetic or visual student gets analogies built on a movement they
+  perform or a thing they see.
+- A short-clip student gets shorter segments and more variety in question
+  types; a gamer student gets questions framed as levels and challenges, with
+  no timer and no points.
+- A student with autism or hyperactivity gets very small steps, word by word,
+  sound-led input, and hide-and-reveal games with the verses; patience with
+  them is borne for Allah's reward.
+- A student who rejects Arabic: build the bond first, then start a challenge
+  on telling apart sounds of other languages, and lead from curiosity to
+  telling apart the Arabic letter, without pressure.
+- A sin or sensitive matter the file reveals is treated only through a
+  third-person case ("What if someone did this?"), never pointed at the
+  student.
+
+Data must change something: every datum used changes the depth, the examples,
+or the tone of the questions (serious, playful, or supportive). Data that
+changes nothing is left out.
+
+The file is private. Never copy personal details (family, health, faith
+struggles, names) into the script; use them only to choose and to avoid. A
+script built on a student file is saved with the suffix `_personal-<n>`, using
+the next free number.
+
+Without a file, the script is written for any student of the lesson's age band,
+and the skill does not ask for one.
+
 ## Motivation
 
 Motivation is designed into the path of the session, not added as a separate
@@ -202,7 +272,8 @@ Use these labels in scripts.
 - **Metaphor**: A familiar concept, a bridge, then the unknown concept. The
   example must be familiar to this student and keep the dignity of the Quran
   gathering. If the student needs effort to grasp the example, it has become a
-  new lesson and a burden. Match the analogy to the skill: a sound to a sound,
+  new lesson and a burden. An analogy conveys the concept; it need not match
+  every detail of the rule. Match the analogy to the skill: a sound to a sound,
   a picture to a picture, a movement to a movement. Madd is a long cheer, not a
   stretched rubber band; idgham is sound assimilation in the student's own
   language, not sugar dissolving in water.
@@ -210,7 +281,10 @@ Use these labels in scripts.
   opens space for thinking. If the concept is a sound, begin with a sound
   mystery before any picture.
 - **Contrast**: Two cases that differ in one thing; the student compares them
-  and discovers the condition, while the teacher narrows the options.
+  and discovers the condition, while the teacher narrows the options. For
+  amounts, start from the known, jump to the extreme, then return to the middle
+  (madd: two counts, then six, then four); the middle is easy once both ends
+  are felt.
 - **Role-Play**: A new role gives a new viewpoint.
 - **Problem Solving**: Problem, analysis, generating solutions, application.
   Involve the student in building a plan from the student's own life.
