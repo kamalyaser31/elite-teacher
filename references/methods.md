@@ -16,6 +16,9 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
 8. الدليل العملي للمعلم النخبة
 9. مهارة جمع وتحليل البيانات (1)
 10. من جمع البيانات إلى الذكاء المعلوماتي
+11. التحديات الأشهر في تعليم الأعاجم: من التخطيط المثالي إلى صدمة الواقع
+12. إعادة هندسة درس التجويد
+13. التحديات الأشهر في تعليم الأعاجم 3: من إدارة المشكلة إلى هندسة الحصة
 
 Supplementary lecture: هندسة الدوافع: إطار Octalysis
 
@@ -87,6 +90,12 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
   articulation points and applications at once collapse the focus.
 - **Small wins**: Divide a discovery into steps, such as meaning, then item,
   then condition. Each step reached builds the student's confidence.
+- **Momentum**: The first response is the hardest to get, like a snowball at
+  rest. Open with an easy question the student is sure to answer: small task,
+  small win, measured praise, then wider engagement.
+- **Continuous consolidation**: Bring an earlier discovery back inside a later
+  one, such as reviewing qalqalah while discovering tafkhim, so it is not
+  forgotten by the end.
 - **First impression**: The first lesson of a series also trains the discovery
   mindset and builds trust; give it more sure wins and short, certain steps,
   so the harder rules later arrive with pleasure.
@@ -134,6 +143,24 @@ These apply to tajweed and recitation lessons only.
   application: the student finds examples in what they have memorised; (8)
   discovering the remaining letters; (9) the remaining conditions and kinds;
   (10) returning to the book.
+- **Choosing the stimulus**: Two sounds the student knows, with a contrast the
+  ear catches at once, such as a lion's roar and a cat's meow. Reject a visual
+  stimulus, such as a full and an empty balloon.
+- **Deliberate mispronunciation**: The teacher may say an everyday word of the
+  student's own language wrongly ("Daddy" with a sound like ض); the student
+  corrects it and discovers the difference between د and ض. This is never done
+  with a word of the Quran.
+- **Clearest case first**: Begin practice with the case where the sound is
+  strongest, such as a letter with fatha followed by alif, then move step by
+  step to the weaker ones. Never begin with kasra.
+- **Default, trigger, return**: The student learns the default state, then what
+  changes it, then what brings it back: lam is thin; it turns thick in the name
+  of Allah; a kasra before it makes it thin again. Use no grammar terms.
+- **Describe the sound, not a weight**: Say "thick and thin sounds", not "heavy
+  and light letters".
+- **Memory aids last**: A mnemonic such as «خص ضغط قظ» as a tongue twister, or
+  grouping letters by shape, is only a bridge for memory after the sound is
+  mastered; the student is never obliged to memorise it.
 - **Memorised verses first**: Separate the skill of reading from the skill of
   discovering the rule: the rule is found in verses the student already knows
   by heart.
@@ -211,17 +238,45 @@ decisions:
 - Read the keys the file gives: a favourite teacher shows the motivation key
   (makes them laugh: humour; praises them: encouragement); the city shows the
   culture and the kind of example the student connects with.
-- A student hurt by criticism or comparison gets no direct correction and no
-  comparison with others; hints and plan C are worded as support.
+- Build the first question on the student's interest, provided it leads into
+  the lesson.
+- A teenager may show one of five patterns. They overlap, so follow the
+  dominant one and never put the student in a fixed mould:
+  - **Distracted** (drained energy): short, quick tasks. Each question asks
+    for one step only, and questions that return to an earlier point come more
+    often, because this student forgets quickly.
+  - **Enthusiastic but scattered**: a clear step-by-step order that keeps the
+    passion alive.
+  - **Sensitive** (fears correction): name the success first, then the
+    correction as a small point; no direct correction, and hints and plan C
+    are worded as support.
+  - **Forced** (comes only for the parents): more points of choice, so the
+    student shares in steering the session.
+  - **Arguer** (tests the teacher): accept the question and explore it side by
+    side ("Fair question. Let's think about it together."), answer it only
+    from the lesson, and turn the energy toward guarding the religion.
 - A kinesthetic or visual student gets analogies built on a movement they
   perform or a thing they see.
 - A short-clip student gets shorter segments and more variety in question
   types; a gamer student gets questions framed as levels and challenges, with
   no timer and no points.
-- A student with autism or hyperactivity gets very small steps, word by word,
-  and sound-led input; patience with them is borne for Allah's reward.
+- A student with autism gets very small steps, word by word, and sound-led
+  input; patience with them is borne for Allah's reward.
+- A hyperactive student's movement is used, not suppressed: a question lets the
+  student act out a meaning with a safe movement and describe it aloud, never
+  while reciting.
+- A student who interrupts often gets the role of detective or discoverer, so
+  the talking becomes part of the lesson.
+- A distraction that cannot be removed, such as a pet, a younger sibling, or a
+  toy, becomes the audience: in the role-reversal question the student explains
+  the rule to it. The script names no one.
 - A student who rejects Arabic: build the bond first, then lead gently by
   curiosity, without pressure.
+- A student who reads the Quran in Latin letters discovers their shortfall by
+  comparing two Arabic letters that Latin writes as one, without a clash.
+- A silent or fearful child gets full gentleness and short, safe questions.
+  The script never states a psychological diagnosis; silence is not always
+  stubbornness and may need a specialist.
 - A sin or sensitive matter the file reveals is treated only through a
   third-person case ("What if someone did this?"), never pointed at the
   student.
@@ -248,7 +303,8 @@ should feel curiosity and ownership, not feel that a game is being played.
   rousing phrases.
 - **Curiosity gap**: Open a question early and leave it unanswered until the
   student returns to it near the end.
-- **Choice**: At one point the student chooses, or brings their own way.
+- **Choice**: At one point the student chooses, or brings their own way. Every
+  option offered serves the lesson's goal.
 - **Ownership**: Build one point on the student's own example from their life,
   so the lesson becomes theirs.
 - **Progressive summary**: Before moving on, the student sums up in one sentence
@@ -292,7 +348,10 @@ Use these labels in scripts.
   amounts, start from the known, jump to the extreme, then return to the middle
   (madd: two counts, then six, then four); the middle is easy once both ends
   are felt.
-- **Role-Play**: A new role gives a new viewpoint.
+- **Role-Play**: A new role gives a new viewpoint. In role reversal the student
+  becomes the teacher and explains the rule, which builds confidence and
+  removes the fear of being judged. The teacher never makes a deliberate
+  mistake in reciting the Quran for the student to correct.
 - **Problem Solving**: Problem, analysis, generating solutions, application.
   Involve the student in building a plan from the student's own life.
 - **Case Sorting**: Present several short cases; the student sorts them against

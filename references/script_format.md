@@ -51,7 +51,12 @@ every point stays covered.
     question gets its own line, after the student's answer.
   - No yes-or-no question: it gives no evidence. Ask what, which, or what
     differs ("What did you hear?", not "Did you hear it?"). Never "Do you
-    understand?" or any equivalent check.
+    understand?" or any equivalent check. A choice between two options is
+    allowed.
+  - The script's first question is easy, with an answer the student is sure
+    to have.
+  - No confrontation, threat, or comparison with another person. Correct the
+    answer, never the student.
   - One case per question. In case sorting, give the cases one after another,
     never as a list in one line.
   - About fifteen words at most.
@@ -116,6 +121,8 @@ Build these into the questions, with no separate game, points, or time limit:
 - One point built on the student's own example from their life.
 - One question closing each segment, where the student sums up in one sentence
   what that segment discovered.
+- One question in a later segment that makes the student use what an earlier
+  segment discovered.
 
 ## Closing
 
@@ -125,7 +132,8 @@ the book, then the Reflection question.
 
 - The last segment is a Performance Check. The teacher hears, not sees, the
   student: the student narrates each step aloud while performing it, or retells
-  the lesson's key point in their own words. Include one new case the session
+  the lesson's key point in their own words. In one question the student
+  becomes the teacher and explains the rule to you. Include one new case the session
   did not show, so the student transfers the idea. In a recitation lesson, one
   question compares the student's first reading in the session with the last:
   "What changed?". End it with one `Success:` line.
