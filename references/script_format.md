@@ -87,6 +87,8 @@ every point stays covered.
 
 - Every point in every section of the lesson is reached by discovery. A
   segment with no explain line is the best segment.
+- Order the questions of a discovery: observe, compare, conclude.
+- Word no simplified rule as absolute when the lesson gives an exception to it.
 - Discover a definition from examples: the student sorts or describes cases,
   then states the rule in their own words.
 - Discover a list by asking first: the student proposes the items, then the

@@ -19,6 +19,7 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
 11. التحديات الأشهر في تعليم الأعاجم: من التخطيط المثالي إلى صدمة الواقع
 12. إعادة هندسة درس التجويد
 13. التحديات الأشهر في تعليم الأعاجم 3: من إدارة المشكلة إلى هندسة الحصة
+14. من تعقيد القاعدة إلى بساطة الاكتشاف
 
 Supplementary lecture: هندسة الدوافع: إطار Octalysis
 
@@ -105,6 +106,12 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
 - **Do not explain water with water**: When a concept is self-evident, such as
   lengthening a sound, skip any definition, story, or lead-in; go straight to
   live examples and let the student find what they share.
+- **Observe, compare, conclude**: Order the questions of a discovery this way,
+  even for an easy rule: the easy lesson trains the student to notice, which
+  the harder lessons need.
+- **A shortcut stays true**: A simplification is a temporary bridge, never a
+  false absolute rule. When the lesson gives an exception, say "in most words",
+  not "always", until the student reaches it.
 - **One example at a time**: Show one example, then the next; a large set at
   once signals difficulty.
 - **Attention pulses**: Attention fades along one pattern and renews in pulses:
@@ -145,7 +152,11 @@ These apply to tajweed and recitation lessons only.
   (10) returning to the book.
 - **Choosing the stimulus**: Two sounds the student knows, with a contrast the
   ear catches at once, such as a lion's roar and a cat's meow. Reject a visual
-  stimulus, such as a full and an empty balloon.
+  stimulus, such as a full and an empty balloon. When the student already
+  applies the rule by habit in memorised verses, such as stopping at the end of
+  the verses of Al-Fatihah, those verses are the stimulus; words of the
+  student's own language serve only for hearing the difference between two
+  sounds.
 - **Deliberate mispronunciation**: The teacher may say an everyday word of the
   student's own language wrongly ("Daddy" with a sound like ض); the student
   corrects it and discovers the difference between د and ض. This is never done
@@ -153,6 +164,16 @@ These apply to tajweed and recitation lessons only.
 - **Clearest case first**: Begin practice with the case where the sound is
   strongest, such as a letter with fatha followed by alif, then move step by
   step to the weaker ones. Never begin with kasra.
+- **Most frequent case first**: When a rule has several cases, begin with the
+  one met most often in recitation, such as the hamzah of «ال» with fatha, and
+  end with the exceptions. "Clearest case first" governs practising one sound;
+  this governs the order of the cases.
+- **Same word, joined and stopped**: The student reads one word joined, then
+  stopping on it, and discovers what changed; then tries a new word, taking
+  care to add no extra sound at its end.
+- **One decision per question**: Never ask for several judgements at once, such
+  as noun or verb, the vowel of the third letter, and start or middle. Each
+  gets its own question.
 - **Default, trigger, return**: The student learns the default state, then what
   changes it, then what brings it back: lam is thin; it turns thick in the name
   of Allah; a kasra before it makes it thin again. Use no grammar terms.
