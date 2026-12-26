@@ -13,3 +13,4 @@ config.ini
 *.dll
 *.db
 *.zip
+outputs/
