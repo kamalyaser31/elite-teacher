@@ -20,6 +20,7 @@ through the Absorb workflow in [SKILL.md](../SKILL.md).
 12. إعادة هندسة درس التجويد
 13. التحديات الأشهر في تعليم الأعاجم 3: من إدارة المشكلة إلى هندسة الحصة
 14. من تعقيد القاعدة إلى بساطة الاكتشاف
+15. الدليل الإرشادي لمعلم التجويد المعاصر
 
 Supplementary lecture: هندسة الدوافع: إطار Octalysis
 
@@ -97,6 +98,10 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
 - **Continuous consolidation**: Bring an earlier discovery back inside a later
   one, such as reviewing qalqalah while discovering tafkhim, so it is not
   forgotten by the end.
+- **Build on the earlier lesson**: When the lesson builds on an earlier one in
+  its series, the discovery starts from what the student learned there: the
+  ikhfa of meem before ba prepares for iqlab. Reusing known ground lowers the
+  shock of the new rule.
 - **First impression**: The first lesson of a series also trains the discovery
   mindset and builds trust; give it more sure wins and short, certain steps,
   so the harder rules later arrive with pleasure.
@@ -164,10 +169,25 @@ These apply to tajweed and recitation lessons only.
 - **Clearest case first**: Begin practice with the case where the sound is
   strongest, such as a letter with fatha followed by alif, then move step by
   step to the weaker ones. Never begin with kasra.
-- **Most frequent case first**: When a rule has several cases, begin with the
-  one met most often in recitation, such as the hamzah of «ال» with fatha, and
-  end with the exceptions. "Clearest case first" governs practising one sound;
-  this governs the order of the cases.
+- **Fewest steps first**: When a rule has several cases, begin with the one
+  performed in the fewest steps: in idgham, lam and ra (no ghunnah) come before
+  meem and noon. Between equal cases, begin with the one met most often in
+  recitation, such as the hamzah of «ال» with fatha. End with the exceptions.
+  "Clearest case first" governs practising one sound; this governs the order
+  of the cases.
+- **Normal sound as the reference**: The student first says the sound as they
+  always do, such as a clear meem, then reads an example where it changes and
+  answers "What changed?".
+- **The student describes the sound first**: The student describes the change
+  in their own words, and the next questions build on that description before
+  the term arrives. When a term's literal meaning can mislead, correct it: in
+  ikhfa ("hiding") the noon is not deleted; its ghunnah remains.
+- **Break down the performance**: Each step of a performance gets its own
+  question. In the idgham of meem: merging the two letters, then holding the
+  ghunnah for two counts.
+- **Sound before script**: Secure the sound first, then show its written forms.
+  The student discovers that tanween sounds like a noon sakinah, then sees how
+  the mushaf writes it.
 - **Same word, joined and stopped**: The student reads one word joined, then
   stopping on it, and discovers what changed; then tries a new word, taking
   care to add no extra sound at its end.

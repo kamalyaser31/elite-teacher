@@ -61,7 +61,8 @@ every point stays covered.
     never as a list in one line.
   - About fifteen words at most.
   - Everyday spoken words, not the lesson's written or translated vocabulary
-    ("He knows everything", not "His knowledge encompasses everything").
+    ("He knows everything", not "His knowledge encompasses everything"). A
+    tajweed script in a language other than Arabic stays at level A1 to A2.
   - No reference to the script itself, such as segment numbers. Point back
     with the student's own words instead ("Remember the person you respect?").
   - The question comes first or after one short lead-in, never after a
