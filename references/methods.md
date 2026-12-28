@@ -2,7 +2,8 @@
 
 The single source of the teaching methods this skill applies. It condenses the
 lecture summaries of the course "صناعة النخبة" (Qur'an Guides). Update it only
-through the Absorb workflow in [SKILL.md](../SKILL.md).
+through the Absorb workflow in [SKILL.md](../SKILL.md) or a review the user
+approves.
 
 ## Absorbed Lectures
 
@@ -26,16 +27,6 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
 
 ## Core Stance
 
-- **Dua before tools**: The order of the work is dua, then understanding the
-  student, then strategies, then tools. The teacher makes dua for the student
-  ("O Allah, make him love the Quran"). The teacher may tell the student "I
-  make dua for you", without naming night prayer or any hidden deed. Dua is
-  worship seeking Allah's pleasure, not a technique for winning trust.
-- **The godly teacher**: AI tools and videos explain, interact, and correct for
-  free. What they cannot do remains the teacher's: to carry the student's
-  concern and want the student's guidance, to tie the student to Allah and make
-  dua, to notice the heart and not only the performance, and to deal with a
-  person, not a task.
 - **Contractor or engineer**: The contractor delivers the content; the
   engineer designs an experience whose effect reaches from the mind to the
   soul. Lecturing looks fast, but repetition consumes the time; discovery costs
@@ -63,6 +54,34 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
   journey runs experience, understand, believe, internalise, transfer: the
   proof is using the idea in a case the session did not show.
 
+## The Teacher's Practice
+
+What the teacher does around and during the session. None of it is written in
+the script.
+
+- **Dua before tools**: The order of the work is dua, then understanding the
+  student, then strategies, then tools. The teacher makes dua for the student
+  ("O Allah, make him love the Quran"). The teacher may tell the student "I
+  make dua for you", without naming night prayer or any hidden deed. Dua is
+  worship seeking Allah's pleasure, not a technique for winning trust.
+- **The godly teacher**: AI tools and videos explain, interact, and correct for
+  free. What they cannot do remains the teacher's: to carry the student's
+  concern and want the student's guidance, to tie the student to Allah and make
+  dua, to notice the heart and not only the performance, and to deal with a
+  person, not a task.
+- **Progress over perfection**: Accept a sound, roughly 80% correct performance,
+  note the remaining error, keep moving, and return to it briefly later. Do not
+  stop the whole journey for one small mistake.
+- **Feedback engine**: Continuous checking steers the session. If the student
+  fails after a transition, the gap is in the transition: build a bridge of
+  micro-steps instead of jumping.
+- **Flowing correction**: Do not stop the student at every mistake while
+  reciting; that breaks the flow. Note the mistakes, correct them together at
+  the end, then close with a faith reflection.
+- **Reinforcement**: Scheduled encouragement (expected) and unexpected
+  encouragement, both to keep the student's motivation. It matches the size of
+  the achievement; over-rewarding feels fake and loses its value.
+
 ## The Three Principles
 
 - **Insight (knowledge + conviction)**: The teacher knows the depth beneath the
@@ -74,7 +93,7 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
   problem, ask whether it can be seen another way. Turn an obstacle into a
   teaching tool: an energetic child acts out a movement; a list to memorise
   becomes a pattern to test; a command to love becomes the reasons for love
-  ("Allah loves me and provides for me, so I love Him").
+  ("Allah created me and provides for me, so I love Him").
 - **Priority (goal before tool)**: Before every step ask: does this bring the
   student closer to the goal? If not, drop it, however impressive. Avoid two
   traps: the fun trap (many games that hide the goal) and the hardship trap
@@ -109,8 +128,9 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
   student understands at once in their own language, then the Arabic term, then
   join the two ("bouncing sound: qalqalah"). Terms serve understanding.
 - **Do not explain water with water**: When a concept is self-evident, such as
-  lengthening a sound, skip any definition, story, or lead-in; go straight to
-  live examples and let the student find what they share.
+  lengthening a sound, skip any definition, story, or explanation. One short
+  live sound, such as "Goooal!", is the hook; then go straight to examples
+  and let the student find what they share.
 - **Observe, compare, conclude**: Order the questions of a discovery this way,
   even for an easy rule: the easy lesson trains the student to notice, which
   the harder lessons need.
@@ -129,97 +149,111 @@ Supplementary lecture: هندسة الدوافع: إطار Octalysis
 - **Return to the book**: All interactive creativity evaporates unless it is
   tied to the student's written reference. Close every session by having the
   student find, in their written lesson, what they discovered.
-- **Progress over perfection**: Accept a sound, roughly 80% correct performance,
-  note the remaining error, keep moving, and return to it briefly later. Do not
-  stop the whole journey for one small mistake.
-- **Feedback engine**: Continuous checking steers the session. If the student
-  fails after a transition, the gap is in the transition: build a bridge of
-  micro-steps instead of jumping.
 - **Every student deserves design**: An easy, excellent student is not left to
   routine; that student also deserves a designed experience that builds the
   heart, not only the sounds.
 
 ## Recitation Lessons
 
-These apply to tajweed and recitation lessons only.
+These apply to tajweed and recitation lessons only, in the order of the session.
 
-- **Paths**: A tajweed lesson uses the full ten paths: concept, letters,
-  condition, performance, kinds; then the written Quranic form, wider
+### Plan of the Session
+
+- **Joker plan**: The order of the segments: (1) an unexpected stimulus, such as
+  a long "Goal!" cheer or a word said with the nose closed; (2) a question that
+  interprets it; (3) linking it to a Quran word from the student's memorised
+  verses or the lesson; (4) discovering the first letter by comparison; (5)
+  discovering the condition; (6) tuning the performance on one letter and one
+  condition, where the teacher's model comes; (7) application: the student finds
+  examples in what they have memorised; (8) discovering the remaining letters;
+  (9) the remaining conditions and kinds; (10) returning to the book.
+- **Paths**: Ten paths help sort the lesson's points into those steps: concept,
+  letters, condition, performance, kinds; then the written Quranic form, wider
   practice, exceptions, inoculation against common mistakes, and the reason
-  behind the rule.
-- **Joker plan**: (1) an unexpected stimulus, such as a long "Goal!" cheer or a
-  word said with the nose closed; (2) a question that interprets it; (3)
-  linking it to a Quran word from the lesson or the student's memorised
-  verses; (4) discovering the first letter by comparison; (5) discovering the
-  condition; (6) tuning the performance on one letter and one condition; (7)
-  application: the student finds examples in what they have memorised; (8)
-  discovering the remaining letters; (9) the remaining conditions and kinds;
-  (10) returning to the book.
-- **Choosing the stimulus**: Two sounds the student knows, with a contrast the
-  ear catches at once, such as a lion's roar and a cat's meow. Reject a visual
-  stimulus, such as a full and an empty balloon. When the student already
-  applies the rule by habit in memorised verses, such as stopping at the end of
-  the verses of Al-Fatihah, those verses are the stimulus; words of the
-  student's own language serve only for hearing the difference between two
-  sounds.
+  behind the rule. A path the lesson does not cover is left out.
+
+### Stimulus
+
+- **Choosing the stimulus**: When the student already applies the rule by habit
+  in memorised verses, such as stopping at the end of the verses of Al-Fatihah,
+  those verses are the stimulus. Otherwise use two sounds the student knows,
+  with a contrast the ear catches at once, such as a lion's roar and a cat's
+  meow. Reject a visual stimulus, such as a full and an empty balloon. Words of
+  the student's own language serve only for hearing a sound.
+- **Writing the stimulus**: The sound is part of the question itself, with no
+  note to the teacher: "Goooal! What did my voice do?", "Hold your nose and say
+  'moon'. What changed?".
 - **Deliberate mispronunciation**: The teacher may say an everyday word of the
   student's own language wrongly ("Daddy" with a sound like ض); the student
   corrects it and discovers the difference between د and ض. This is never done
   with a word of the Quran.
-- **Clearest case first**: Begin practice with the case where the sound is
-  strongest, such as a letter with fatha followed by alif, then move step by
-  step to the weaker ones. Never begin with kasra.
+
+### Discovery
+
+- **Memorised verses first**: Separate the skill of reading from the skill of
+  discovering the rule: the rule is found in verses the student already knows
+  by heart. Every comparison before the teacher's model is between words the
+  student recites from memory.
+- **Normal sound as the reference**: The student first says the sound as they
+  always do, such as a clear meem, then recites a memorised verse where it
+  changes and answers "What changed?".
+- **Same word, joined and stopped**: The student recites one memorised word
+  joined, then stopping on it, and discovers what changed. After the model they
+  try a new word, taking care to add no extra sound at its end.
+- **The student describes the sound first**: The student describes the change
+  in their own words, and the next questions build on that description before
+  the term arrives. Describe a sound, not a weight: "thick and thin sounds",
+  not "heavy and light letters". When a term's literal meaning can mislead,
+  correct it: in ikhfa ("hiding") the noon is not deleted; its ghunnah remains.
+- **Triggers before names**: Teach a rule by the cause the student can see, not
+  by the name of its type: a madd letter followed by a hamza or a shaddah calls
+  for a longer madd. The student discovers the trigger; the name follows it.
+- **Default, trigger, return**: The student learns the default state, then what
+  changes it, then what brings it back: lam is thin; it turns thick in the name
+  of Allah; a kasra before it makes it thin again.
+- **One decision per question, no grammar**: Never ask for several judgements at
+  once, such as the vowel of the third letter and whether the word starts or
+  continues; each gets its own question. Never ask whether a word is a noun or
+  a verb: words that break the pattern are met as exceptions.
+
+### Order of Cases
+
 - **Fewest steps first**: When a rule has several cases, begin with the one
   performed in the fewest steps: in idgham, lam and ra (no ghunnah) come before
   meem and noon. Between equal cases, begin with the one met most often in
   recitation, such as the hamzah of «ال» with fatha. End with the exceptions.
-  "Clearest case first" governs practising one sound; this governs the order
-  of the cases.
-- **Normal sound as the reference**: The student first says the sound as they
-  always do, such as a clear meem, then reads an example where it changes and
-  answers "What changed?".
-- **The student describes the sound first**: The student describes the change
-  in their own words, and the next questions build on that description before
-  the term arrives. When a term's literal meaning can mislead, correct it: in
-  ikhfa ("hiding") the noon is not deleted; its ghunnah remains.
+  Only the lengths of madd follow another order; see Contrast in the toolbox.
+- **Clearest case first**: Within one case, begin practice where the sound is
+  strongest, then move step by step to the weaker ones. In tafkhim that is a
+  letter with fatha followed by alif, and never kasra.
+
+### Performance
+
+- **Model after discovery**: The teacher pronounces a Quran word only after the
+  student has discovered the concept and the condition; see Modeling in the
+  toolbox.
 - **Break down the performance**: Each step of a performance gets its own
   question. In the idgham of meem: merging the two letters, then holding the
   ghunnah for two counts.
-- **Sound before script**: Secure the sound first, then show its written forms.
-  The student discovers that tanween sounds like a noon sakinah, then sees how
-  the mushaf writes it.
-- **Same word, joined and stopped**: The student reads one word joined, then
-  stopping on it, and discovers what changed; then tries a new word, taking
-  care to add no extra sound at its end.
-- **One decision per question**: Never ask for several judgements at once, such
-  as noun or verb, the vowel of the third letter, and start or middle. Each
-  gets its own question.
-- **Default, trigger, return**: The student learns the default state, then what
-  changes it, then what brings it back: lam is thin; it turns thick in the name
-  of Allah; a kasra before it makes it thin again. Use no grammar terms.
-- **Describe the sound, not a weight**: Say "thick and thin sounds", not "heavy
-  and light letters".
-- **Memory aids last**: A mnemonic such as «خص ضغط قظ» as a tongue twister, or
-  grouping letters by shape, is only a bridge for memory after the sound is
-  mastered; the student is never obliged to memorise it.
-- **Memorised verses first**: Separate the skill of reading from the skill of
-  discovering the rule: the rule is found in verses the student already knows
-  by heart.
-- **Triggers before names**: Teach a rule by the cause the student can see, not
-  by the name of its type: a madd letter followed by a hamza or a shaddah calls
-  for a longer madd. The student discovers the trigger; the name follows it.
 - **Practical before theoretical**: How it is pronounced, how long, and when it
   applies come first. Definitions and names of kinds stay short; the reason is
   given in a simple form and never tested. For non-Arabs the Arabic name of a
   rule is never tested.
+
+### After the Sound Is Mastered
+
+- **Sound before script**: The letters, vowels, hamza, and shaddah that form
+  the condition are part of the rule. The mushaf's own signs, such as the madd
+  sign and the written forms of tanween, come after mastery, as support: the
+  student discovers that tanween sounds like a noon sakinah, then sees how the
+  mushaf writes it.
+- **Memory aids last**: A mnemonic such as «خص ضغط قظ» as a tongue twister, or
+  grouping letters by shape, is only a bridge for memory after the sound is
+  mastered; the student is never obliged to memorise it.
 - **No false supports**: Never write a Quran word in Latin letters, which
   teaches an approximate sound, and never tie a rule to a colour-coded mushaf,
   whose cue vanishes when the student recites from memory. The response rests
-  on rule and condition; the mushaf sign comes after mastery, as support.
-- **Flowing correction**: Do not stop the student at every mistake while
-  reciting; that breaks the flow. Note the mistakes, correct them together at
-  the end, then close with a faith reflection. This is the teacher's practice,
-  not a line of the script.
+  on rule and condition.
 
 ## Idea Lab
 
@@ -233,7 +267,7 @@ The process for designing a session, before any tool:
    part. Thinking without paths ("How do I explain this? Where do I start?")
    ends in paralysis. In any lesson, the paths are its sections, core first:
    the concept before its details, and exceptions never first. A tajweed lesson
-   uses the paths in Recitation Lessons.
+   uses the plan in Recitation Lessons.
 3. **Brainstorm**: Quantity before quality. Generate many options without
    judging; never use idea-killing words ("hard", "impossible", "costly",
    "silly"). Wild ideas are later merged and reshaped.
@@ -288,19 +322,19 @@ decisions:
     often, because this student forgets quickly.
   - **Enthusiastic but scattered**: a clear step-by-step order that keeps the
     passion alive.
-  - **Sensitive** (fears correction): name the success first, then the
-    correction as a small point; no direct correction, and hints and plan C
-    are worded as support.
+  - **Sensitive** (fears correction): a question may open with a few words
+    that name the success; the correction comes indirectly, as a small point
+    inside the next question; hints and plan C are worded as support.
   - **Forced** (comes only for the parents): more points of choice, so the
     student shares in steering the session.
   - **Arguer** (tests the teacher): accept the question and explore it side by
     side ("Fair question. Let's think about it together."), answer it only
     from the lesson, and turn the energy toward guarding the religion.
 - A kinesthetic or visual student gets analogies built on a movement they
-  perform or a thing they see.
+  perform or a thing they see. In tajweed the analogy stays a sound.
 - A short-clip student gets shorter segments and more variety in question
   types; a gamer student gets questions framed as levels and challenges, with
-  no timer and no points.
+  no timer and no points; this is the one case where a game may show.
 - A student with autism gets very small steps, word by word, and sound-led
   input; patience with them is borne for Allah's reward.
 - A hyperactive student's movement is used, not suppressed: a question lets the
@@ -315,6 +349,10 @@ decisions:
   curiosity, without pressure.
 - A student who reads the Quran in Latin letters discovers their shortfall by
   comparing two Arabic letters that Latin writes as one, without a clash.
+- A student used to the Urdu (Indo-Pakistani) mushaf knows other vowel and
+  stopping signs. Build no question on a sign their mushaf does not have,
+  start from what their eyes are used to, and do not judge a mistake before
+  knowing its visual source.
 - A silent or fearful child gets full gentleness and short, safe questions.
   The script never states a psychological diagnosis; silence is not always
   stubbornness and may need a specialist.
@@ -358,12 +396,13 @@ should feel curiosity and ownership, not feel that a game is being played.
 
 ## Strategy Toolbox
 
-Use these labels in scripts.
+Use these labels in segment headings, except Mind Map, which is a method inside
+a segment.
 
 - **Guided Discovery**: The umbrella method. Problem, narrowing questions, hint,
   student conclusion, then the teacher confirms. When the student stumbles, the
   hint points to something from the student's world; never give the answer
-  outright, and never say only "try again".
+  before the student has tried, and never say only "try again".
 - **Experiential Learning**: Experience, observation, thinking, conclusion.
   Knowledge that is seen and lived goes deeper than knowledge that is told.
 - **Prediction**: Ask the student to predict an outcome before revealing it, so
@@ -399,11 +438,9 @@ Use these labels in scripts.
   a rule, and the boundaries of the rule appear.
 - **Story Chain**: Link the items to be remembered in one story for recall.
 - **Mind Map**: Scattered information, then links, then organised meaning.
-- **Reinforcement**: Scheduled encouragement (expected) and unexpected
-  encouragement, both to keep the student's motivation. It matches the size of
-  the achievement; over-rewarding feels fake and loses its value.
-- **Direct Teaching**: The last resort: one short line that names a term,
-  never a segment of its own except for marital rulings.
+  The student makes the links aloud.
+- **Direct Teaching**: The last resort: a short explain line. It is a segment
+  of its own only for the rulings the Islamic Boundaries keep out of discovery.
 - **Performance Check**: The student performs or explains; the teacher judges
   from what the student does.
 
@@ -425,8 +462,9 @@ These boundaries override any method above. Apply them silently in scripts.
   ordinary, unnamed, fictional characters.
 - Reinforcement is the teacher's encouragement. Never present Allah's reward as
   a motivational technique; state a reward only as revelation states it.
-- Every metaphor returns to servitude to Allah; do not reduce worship to worldly
-  benefits.
+- Every metaphor for worship, belief, or character returns to servitude to
+  Allah; do not reduce worship to worldly benefits. A sound comparison in
+  tajweed only shows the sound, and keeps the dignity of the Quran.
 - Motives lead the student to what benefits them and brings them nearer to
   Allah; they never manipulate the student. No act of worship is explained as a
   psychological motive, and no student is told they hold a rank unless the
@@ -435,9 +473,9 @@ These boundaries override any method above. Apply them silently in scripts.
   in the third person ("a woman…"), never about the student, and teach marital
   rulings by Direct Teaching only.
 - Build no discovery question on a ruling that turns on fine juristic detail,
-  such as broken or interrupted bleeding patterns. Teach only what the lesson
-  states, and if the student asks beyond it, refer the question to a
-  trustworthy qualified scholar.
+  such as broken or interrupted bleeding patterns; give it by Direct Teaching.
+  Teach only what the lesson states, and if the student asks beyond it, refer
+  the question to a trustworthy qualified scholar.
 - The reason behind a ruling is discussed only as the lesson states it;
   obedience never waits for the reason.
 - Use only the verses, hadiths, and rulings in the lesson, as the lesson gives

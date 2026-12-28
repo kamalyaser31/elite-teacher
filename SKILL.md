@@ -12,11 +12,13 @@ Before either workflow, read [methods.md](references/methods.md).
 
 ## Workflow A: Discovery Script
 
-The input is a finished lesson from the `islamic-lesson-planner` skill. That
-skill owns the lesson's content and evidence, so this skill trusts the lesson
-as it is: it does not verify, fetch, or add any verse, hadith, or ruling, and
-does not review or edit the lesson. If no lesson file exists yet, tell the user
-to prepare it with `islamic-lesson-planner` first.
+The input is a finished lesson, from the `islamic-lesson-planner` skill or from
+a series with its own project, such as the tajweed series. The lesson's source
+owns its content and evidence, so this skill trusts the lesson as it is: it
+does not verify, fetch, or add any verse, hadith, or ruling, and does not
+review or edit the lesson. If no lesson file exists yet, tell the user to
+prepare it there first. If the series' own reference records decisions about
+its guides, follow them, except the save path, which the format file sets.
 
 1. **Read the lesson** the user names, in full.
 2. **Derive the inputs without asking.** Take the age band, level, and student
@@ -28,18 +30,23 @@ to prepare it with `islamic-lesson-planner` first.
    `lessons\outputs` and their German translations under `lessons\outputs_de`,
    in the same path folder with the same numeric prefix. If the lesson exists
    in both and the user named no language, ask which one the script should
-   use. Then read and write from that language's lesson file.
+   use. Then read and write from that language's lesson file. If the user
+   asks for a language the lesson does not exist in, write the script directly
+   in it from the approved lesson.
 3. **Plan the segments.** Read [script_format.md](references/script_format.md).
    Run the Idea Lab from the methods guide silently: the data is what the
    lesson file and the user's request give; the paths are the lesson's
-   sections, each covering all its points, core first; brainstorm several
-   ideas per path, keep the best fit as plan A and the next as plans B and C;
+   sections, each covering all its points, core first (in tajweed, the Joker
+   plan); brainstorm several ideas per path, keep the best fit as plan A and the next as plans B and C;
    weave them into one journey. Give every path a segment and a discovery
    strategy label.
 4. **Write the script** in the student's language. Before saving, check it:
    does each discovery start from what the student already knows; does each
    question carry one target; does a sound rule start from a sound; is contrast
-   used wherever a difference is taught? Fix what fails, then save it under
+   used wherever a difference is taught; is no question a yes-or-no question;
+   is every item of the format file's Motivation in the Questions and Closing
+   present; is every point of the lesson covered, with nothing added; do the
+   Islamic Boundaries hold? Fix what fails, then save it under
    the path in the format file.
 5. **Report** in Arabic: the saved path and the discovery segments chosen.
 
