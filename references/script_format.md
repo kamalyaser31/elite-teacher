@@ -84,8 +84,9 @@ plan instead, and every point of the lesson falls in one of them.
   the answer, on the same line. The hint is plan B. At a central discovery,
   add plan C between them: `**Hint:** … → **Another way:** … → **Answer:** …`.
 - **No teacher notes.** The script holds only the line types above; it never
-  tells the teacher what to read or do. No question asks the student to listen
-  to a verse, a hadith, or a sentence of the lesson. A list the student
+  tells the teacher what to read or do. Outside recitation lessons, no
+  question asks the student to listen to a verse, a hadith, or a sentence of
+  the lesson. A list the student
   completes ends in an `**Answer:**` line holding the full list.
 - No per-segment goal line: the heading and the questions show it.
 - Separate the lines with blank lines so each renders as its own paragraph.
@@ -111,10 +112,11 @@ plan instead, and every point of the lesson falls in one of them.
     have you heard about the first thing we are asked about?"). If the student
     does not know, an `**Answer:**` line gives it as the lesson states it. No
     explanation follows.
-- **Quran performance is the one exception.** The student discovers the concept
-  and the condition by questions; at the first pronunciation, one
-  `**T (model):**` line runs: listen, repeat, read, naming the word. Nothing
-  outside recitation is modeled. To find the rule, a question may ask the
+- **Quran performance is the one exception.** In a recitation lesson, one
+  `**T (model):**` line names the words the teacher pronounces: listen, repeat,
+  read. It comes before the question that compares them and before the student's
+  first performance; the student then discovers the letter, the condition, and
+  the rule by questions. Nothing outside recitation is modeled. To find the rule, a question may ask the
   student to recite a verse they have memorised; the script writes no text
   outside the lesson.
 - An explain line has at most two short lines and carries only a term, a
@@ -127,7 +129,8 @@ plan instead, and every point of the lesson falls in one of them.
 
 Build these into the questions, with no separate game, points, or time limit:
 
-- One question opened in the first segment and answered near the end.
+- One question opened in the first segment and answered near the end. The
+  student guesses at the start, then compares the guess with what they found.
 - One point where the student chooses or brings their own way.
 - One point built on the student's own example from their life.
 - One question closing each segment, where the student sums up in one sentence

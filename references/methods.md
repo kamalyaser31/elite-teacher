@@ -70,7 +70,8 @@ the script.
   dua, to notice the heart and not only the performance, and to deal with a
   person, not a task.
 - **Progress over perfection**: Accept a sound, roughly 80% correct performance,
-  note the remaining error, keep moving, and return to it briefly later. Do not
+  note the remaining error, keep moving, and return to it briefly later. Treat
+  the major errors first and the minor ones in a later layer. Do not
   stop the whole journey for one small mistake.
 - **Feedback engine**: Continuous checking steers the session. If the student
   fails after a transition, the gap is in the transition: build a bridge of
@@ -121,6 +122,9 @@ the script.
   its series, the discovery starts from what the student learned there: the
   ikhfa of meem before ba prepares for iqlab. Reusing known ground lowers the
   shock of the new rule.
+- **Prepare for later**: When a point of the lesson returns in a harder rule
+  later in the series, let one question make the student notice it, such as
+  that a letter with shaddah is really two letters. Do not name the later rule.
 - **First impression**: The first lesson of a series also trains the discovery
   mindset and builds trust; give it more sure wins and short, certain steps,
   so the harder rules later arrive with pleasure.
@@ -164,9 +168,9 @@ These apply to tajweed and recitation lessons only, in the order of the session.
   interprets it; (3) linking it to a Quran word from the student's memorised
   verses or the lesson; (4) discovering the first letter by comparison; (5)
   discovering the condition; (6) tuning the performance on one letter and one
-  condition, where the teacher's model comes; (7) application: the student finds
-  examples in what they have memorised; (8) discovering the remaining letters;
-  (9) the remaining conditions and kinds; (10) returning to the book.
+  condition; (7) application: the student finds examples in what they have
+  memorised; (8) discovering the remaining letters; (9) the remaining
+  conditions and kinds; (10) returning to the book.
 - **Paths**: Ten paths help sort the lesson's points into those steps: concept,
   letters, condition, performance, kinds; then the written Quranic form, wider
   practice, exceptions, inoculation against common mistakes, and the reason
@@ -192,14 +196,16 @@ These apply to tajweed and recitation lessons only, in the order of the session.
 
 - **Memorised verses first**: Separate the skill of reading from the skill of
   discovering the rule: the rule is found in verses the student already knows
-  by heart. Every comparison before the teacher's model is between words the
-  student recites from memory.
+  by heart.
+- **Model before the comparison**: The teacher pronounces the words or the
+  memorised verse, then asks what the student heard. The student compares
+  correct sounds and never has to guess a sound they have not learnt.
 - **Normal sound as the reference**: The student first says the sound as they
-  always do, such as a clear meem, then recites a memorised verse where it
-  changes and answers "What changed?".
-- **Same word, joined and stopped**: The student recites one memorised word
-  joined, then stopping on it, and discovers what changed. After the model they
-  try a new word, taking care to add no extra sound at its end.
+  always do, such as a clear meem, then hears an example where it changes and
+  answers "What changed?".
+- **Same word, joined and stopped**: The student hears one word joined, then
+  stopped on, and discovers what changed; then tries a new word, taking care to
+  add no extra sound at its end.
 - **The student describes the sound first**: The student describes the change
   in their own words, and the next questions build on that description before
   the term arrives. Describe a sound, not a weight: "thick and thin sounds",
@@ -218,6 +224,8 @@ These apply to tajweed and recitation lessons only, in the order of the session.
 
 ### Order of Cases
 
+- **Paired letters first**: Letters that have a counterpart are discovered in
+  pairs, such as د/ض and ت/ط; then the letters without one, such as خ and غ.
 - **Fewest steps first**: When a rule has several cases, begin with the one
   performed in the fewest steps: in idgham, lam and ra (no ghunnah) come before
   meem and noon. Between equal cases, begin with the one met most often in
@@ -229,12 +237,10 @@ These apply to tajweed and recitation lessons only, in the order of the session.
 
 ### Performance
 
-- **Model after discovery**: The teacher pronounces a Quran word only after the
-  student has discovered the concept and the condition; see Modeling in the
-  toolbox.
 - **Break down the performance**: Each step of a performance gets its own
   question. In the idgham of meem: merging the two letters, then holding the
-  ghunnah for two counts.
+  ghunnah for two counts. A length is measured by something the student can
+  count aloud, such as two short vowels.
 - **Practical before theoretical**: How it is pronounced, how long, and when it
   applies come first. Definitions and names of kinds stay short; the reason is
   given in a simple form and never tested. For non-Arabs the Arabic name of a
@@ -312,7 +318,9 @@ decisions:
 - Fit the wording to the student's language level.
 - Read the keys the file gives: a favourite teacher shows the motivation key
   (makes them laugh: humour; praises them: encouragement); the city shows the
-  culture and the kind of example the student connects with.
+  culture and the kind of example the student connects with; a favourite
+  Companion shows the qualities the student admires; a dream shows the goal to
+  tie the lesson to, without giving the student a rank.
 - Build the first question on the student's interest, provided it leads into
   the lesson.
 - A teenager may show one of five patterns. They overlap, so follow the
@@ -325,7 +333,7 @@ decisions:
   - **Sensitive** (fears correction): a question may open with a few words
     that name the success; the correction comes indirectly, as a small point
     inside the next question; hints and plan C are worded as support.
-  - **Forced** (comes only for the parents): more points of choice, so the
+  - **Forced** (comes only for the parents, or an adult for a spouse): more points of choice, so the
     student shares in steering the session.
   - **Arguer** (tests the teacher): accept the question and explore it side by
     side ("Fair question. Let's think about it together."), answer it only
@@ -340,6 +348,11 @@ decisions:
 - A hyperactive student's movement is used, not suppressed: a question lets the
   student act out a meaning with a safe movement and describe it aloud, never
   while reciting.
+- The kind of school shows the ideas the student meets. When the lesson touches
+  one of them, choose a third-person case the student may face there, and
+  answer it only from the lesson.
+- A social student gets one question in the Performance Check: whom will they
+  explain the lesson to? A follow-up asks what they will say first.
 - A student who interrupts often gets the role of detective or discoverer, so
   the talking becomes part of the lesson.
 - A distraction that cannot be removed, such as a pet, a younger sibling, or a
@@ -401,17 +414,19 @@ a segment.
 
 - **Guided Discovery**: The umbrella method. Problem, narrowing questions, hint,
   student conclusion, then the teacher confirms. When the student stumbles, the
-  hint points to something from the student's world; never give the answer
+  hint points to something from the student's world, or shows where to look
+  ("When we compare letters, we look at the marks first"); never give the answer
   before the student has tried, and never say only "try again".
 - **Experiential Learning**: Experience, observation, thinking, conclusion.
   Knowledge that is seen and lived goes deeper than knowledge that is told.
 - **Prediction**: Ask the student to predict an outcome before revealing it, so
   the mind waits for the answer. A wrong prediction is useful: the correction
   then lands on the student's own idea.
-- **Modeling**: Listen, repeat, read. Used at the first pronunciation in a
-  Quran performance, after the student has discovered the concept and the
-  condition: the first input must be correct, because a mistake the student
-  produces alone costs double to erase.
+- **Modeling**: Listen, repeat, read. Used in recitation lessons only, before
+  the student compares or performs a sound for the first time: the first input
+  must be correct, because a mistake the student produces alone costs double to
+  erase. The model gives the sound; the student still discovers the letter, the
+  condition, and the rule.
 - **Metaphor**: A familiar concept, a bridge, then the unknown concept. The
   example must be familiar to this student and keep the dignity of the Quran
   gathering. If the student needs effort to grasp the example, it has become a
