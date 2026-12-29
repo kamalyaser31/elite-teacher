@@ -103,7 +103,7 @@
 
 ## التثبيت
 
-تعمل المهارة داخل وكيل ذكاء اصطناعي يدعم معيار [agentskills.io](https://agentskills.io)، مثل Claude Code. والمستودع خاص، فيلزم أن يكون لحسابك على GitHub صلاحية الوصول إليه.
+تعمل المهارة داخل وكيل ذكاء اصطناعي يدعم معيار [agentskills.io](https://agentskills.io)، مثل Claude Code.
 
 **بأداة Skills CLI:**
 
